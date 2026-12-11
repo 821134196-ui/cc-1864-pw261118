@@ -1,0 +1,12 @@
+# 对照组：不切班（对应 Coq Example old_table_picks_w1）
+# 同一队列、同一旧班表：甲类工单 jA2 派给 w1（旧资格）。
+# 与 seqA/seqB 对比可见：只有更新资格表后，甲类才会派给 w2（选对人）。
+ROSTER 1 2
+CAP 1:1,1:2,2:2
+ARRIVE 10 1 5
+DISPATCH
+ARRIVE 11 1 5
+ARRIVE 12 2 5
+COMPLETE 1
+DISPATCH
+DISPATCH

@@ -1,0 +1,2 @@
+DISPATCH job=10 wk=1 cls=1 prio=5
+REJECTED line=7 ARRIVE 10 1 5

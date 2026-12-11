@@ -1,0 +1,8 @@
+DIGEST 39d77daf1a399b17535c91e6099abdd7
+FExtract
+R555:564 Coq.extraction.Extraction <> <> lib
+R582:589 Dispatch <> <> lib
+R821:824 Coq.Init.Datatypes <> list ind
+R871:876 Coq.Init.Datatypes <> option ind
+R927:930 Coq.Init.Datatypes <> bool ind
+R980:983 Coq.Init.Datatypes <> prod ind

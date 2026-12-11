@@ -1,0 +1,7 @@
+# 核验拒绝示例（对应 Coq Example reject_duplicate_arrive）
+# 在办工单 10 被再次领取（重复工单号）：检查器必须拒绝
+ROSTER 1 2
+CAP 1:1,1:2,2:2
+ARRIVE 10 1 5
+DISPATCH
+ARRIVE 10 1 5

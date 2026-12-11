@@ -1,0 +1,17 @@
+# 回放一：切班前完成（对应 Coq Example replay_complete_first）
+# 旧班表：w1 可办甲(1)、乙(2)；w2 可办乙(2)
+ROSTER 1 2
+CAP 1:1,1:2,2:2
+# 在办工单 jA1（甲类）派给 w1
+ARRIVE 10 1 5
+DISPATCH
+# 等待队列：甲、乙各一
+ARRIVE 11 1 5
+ARRIVE 12 2 5
+# w1 在切班【前】报完成，名额先空出
+COMPLETE 1
+# 切班：甲类资格移到 w2；w1 只保留乙
+SHIFT 1:2,2:1,2:2
+# 甲类工单只能按新表派给 w2；乙类派给 w1
+DISPATCH
+DISPATCH

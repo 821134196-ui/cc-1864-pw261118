@@ -1,0 +1,6 @@
+DISPATCH job=10 wk=1 cls=1 prio=5
+DISPATCH job=11 wk=2 cls=1 prio=5
+DISPATCH job=12 wk=1 cls=2 prio=5
+DONE events=8 rejected=0 inprog=2 queue=0
+INPROG job=12 wk=1
+INPROG job=11 wk=2

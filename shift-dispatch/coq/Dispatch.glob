@@ -1,0 +1,2181 @@
+DIGEST a6d3ca3bafe0559d486ad35ee2834ae8
+FDispatch
+R1915:1918 Coq.Lists.List <> <> lib
+R1920:1924 Coq.Arith.Arith <> <> lib
+R1926:1929 Coq.Bool.Bool <> <> lib
+R1931:1936 Coq.NArith.NArith <> <> lib
+R1946:1958 Coq.Lists.List ListNotations <> mod
+def 2218:2219 <> Wk
+R2226:2226 Coq.Numbers.BinNums <> N ind
+def 2261:2263 <> Cls
+R2269:2269 Coq.Numbers.BinNums <> N ind
+def 2304:2307 <> Prio
+R2312:2312 Coq.Numbers.BinNums <> N ind
+rec 2362:2364 <> Job
+proj 2379:2382 <> j_id
+proj 2458:2462 <> j_cls
+proj 2474:2479 <> j_prio
+R2388:2388 Coq.Numbers.BinNums <> N ind
+R2467:2469 Dispatch <> Cls def
+R2483:2486 Dispatch <> Prio def
+def 2615:2617 <> Cap
+R2622:2625 Coq.Init.Datatypes <> list ind
+R2630:2632 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2628:2629 Dispatch <> Wk def
+R2633:2635 Dispatch <> Cls def
+def 2651:2654 <> qual
+R2661:2663 Dispatch <> Cap def
+binder 2657:2657 <> c:5
+R2671:2672 Dispatch <> Wk def
+binder 2667:2667 <> w:6
+R2680:2682 Dispatch <> Cls def
+binder 2676:2676 <> k:7
+R2687:2690 Coq.Init.Datatypes <> bool ind
+R2697:2703 Coq.Lists.List <> existsb def
+R2751:2751 Dispatch <> c:5 var
+R2711:2711 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2714:2715 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2718:2718 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 2716:2717 <> k':8
+binder 2712:2713 <> w':9
+binder 2711:2718 <> pat:10
+R2734:2737 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2725:2728 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R2724:2724 Dispatch <> w:6 var
+R2729:2730 Dispatch <> w':9 var
+R2740:2743 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R2739:2739 Dispatch <> k:7 var
+R2744:2745 Dispatch <> k':8 var
+rec 2947:2951 <> State
+proj 2968:2973 <> roster
+proj 3036:3038 <> cap
+proj 3101:3106 <> inprog
+proj 3196:3200 <> queue
+R2977:2980 Coq.Init.Datatypes <> list ind
+R2982:2983 Dispatch <> Wk def
+R3045:3047 Dispatch <> Cap def
+R3110:3113 Coq.Init.Datatypes <> list ind
+R3124:3126 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R3119:3121 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R3116:3118 Dispatch <> Job rec
+R3122:3123 Dispatch <> Wk def
+R3127:3129 Dispatch <> Cap def
+R3205:3208 Coq.Init.Datatypes <> list ind
+R3210:3212 Dispatch <> Job rec
+ind 3282:3286 <> Event
+constr 3293:3298 <> Arrive
+constr 3346:3356 <> ShiftChange
+constr 3420:3427 <> Complete
+constr 3488:3495 <> Dispatch
+R3310:3313 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3307:3309 Dispatch <> Job rec
+R3314:3318 Dispatch <> Event:16 ind
+R3363:3366 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3360:3362 Dispatch <> Cap def
+R3367:3371 Dispatch <> Event:16 ind
+R3436:3439 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R3434:3435 Dispatch <> Wk def
+R3440:3444 Dispatch <> Event:16 ind
+R3502:3506 Dispatch <> Event:16 ind
+def 3808:3813 <> queued
+R3820:3824 Dispatch <> State rec
+binder 3816:3816 <> s:18
+R3833:3833 Coq.Numbers.BinNums <> N ind
+binder 3828:3829 <> id:19
+R3838:3841 Coq.Init.Datatypes <> bool ind
+R3848:3854 Coq.Lists.List <> existsb def
+R3885:3889 Dispatch <> queue proj
+R3891:3891 Dispatch <> s:18 var
+binder 3861:3861 <> j:20
+R3873:3876 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R3867:3870 Dispatch <> j_id proj
+R3872:3872 Dispatch <> j:20 var
+R3877:3878 Dispatch <> id:19 var
+def 3907:3914 <> assigned
+R3921:3925 Dispatch <> State rec
+binder 3917:3917 <> s:21
+R3934:3934 Coq.Numbers.BinNums <> N ind
+binder 3929:3930 <> id:22
+R3939:3942 Coq.Init.Datatypes <> bool ind
+R3949:3955 Coq.Lists.List <> existsb def
+R3995:4000 Dispatch <> inprog proj
+R4002:4002 Dispatch <> s:21 var
+R3963:3963 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3965:3966 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3968:3969 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3971:3971 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 3964:3964 <> j:23
+binder 3963:3971 <> pat:24
+R3983:3986 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R3977:3980 Dispatch <> j_id proj
+R3982:3982 Dispatch <> j:23 var
+R3987:3988 Dispatch <> id:22 var
+def 4018:4024 <> busy_wk
+R4031:4035 Dispatch <> State rec
+binder 4027:4027 <> s:25
+R4043:4044 Dispatch <> Wk def
+binder 4039:4039 <> w:26
+R4049:4052 Coq.Init.Datatypes <> bool ind
+R4059:4065 Coq.Lists.List <> existsb def
+R4101:4106 Dispatch <> inprog proj
+R4108:4108 Dispatch <> s:25 var
+R4073:4073 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R4075:4076 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R4079:4080 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R4082:4082 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 4077:4078 <> w':27
+binder 4073:4082 <> pat:28
+R4090:4093 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R4088:4089 Dispatch <> w':27 var
+R4094:4094 Dispatch <> w:26 var
+def 4124:4130 <> free_wk
+R4137:4141 Dispatch <> State rec
+binder 4133:4133 <> s:29
+R4149:4150 Dispatch <> Wk def
+binder 4145:4145 <> w:30
+R4155:4158 Coq.Init.Datatypes <> bool ind
+R4163:4166 Coq.Init.Datatypes <> negb def
+R4169:4175 Dispatch <> busy_wk def
+R4177:4177 Dispatch <> s:29 var
+R4179:4179 Dispatch <> w:30 var
+def 4283:4294 <> dispatchable
+R4301:4305 Dispatch <> State rec
+binder 4297:4297 <> s:31
+R4313:4315 Dispatch <> Job rec
+binder 4309:4309 <> j:32
+R4320:4323 Coq.Init.Datatypes <> bool ind
+R4330:4336 Coq.Lists.List <> existsb def
+R4390:4395 Dispatch <> roster proj
+R4397:4397 Dispatch <> s:31 var
+binder 4343:4343 <> w:33
+R4359:4362 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4348:4354 Dispatch <> free_wk def
+R4356:4356 Dispatch <> s:31 var
+R4358:4358 Dispatch <> w:33 var
+R4363:4366 Dispatch <> qual def
+R4369:4371 Dispatch <> cap proj
+R4373:4373 Dispatch <> s:31 var
+R4376:4376 Dispatch <> w:33 var
+R4379:4383 Dispatch <> j_cls proj
+R4385:4385 Dispatch <> j:32 var
+def 4508:4515 <> pick_job
+R4522:4526 Dispatch <> State rec
+binder 4518:4518 <> s:34
+R4534:4537 Coq.Init.Datatypes <> list ind
+R4539:4541 Dispatch <> Job rec
+binder 4530:4530 <> q:35
+R4546:4551 Coq.Init.Datatypes <> option ind
+R4553:4555 Dispatch <> Job rec
+R4568:4568 Dispatch <> q:35 var
+R4579:4580 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R4585:4588 Coq.Init.Datatypes <> None constr
+R4595:4598 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4616:4627 Dispatch <> dispatchable def
+R4629:4629 Dispatch <> s:34 var
+R4800:4807 Dispatch <> pick_job:36 def
+R4809:4809 Dispatch <> s:34 var
+R4650:4657 Dispatch <> pick_job:36 def
+R4659:4659 Dispatch <> s:34 var
+R4684:4687 Coq.Init.Datatypes <> None constr
+R4692:4695 Coq.Init.Datatypes <> Some constr
+R4712:4715 Coq.Init.Datatypes <> Some constr
+R4734:4737 Coq.NArith.BinNat <> ::N_scope:x_'<?'_x not
+R4726:4731 Dispatch <> j_prio proj
+R4738:4743 Dispatch <> j_prio proj
+R4767:4770 Coq.Init.Datatypes <> Some constr
+R4755:4758 Coq.Init.Datatypes <> Some constr
+def 4899:4905 <> pick_wk
+R4912:4916 Dispatch <> State rec
+binder 4908:4908 <> s:38
+R4924:4926 Dispatch <> Cls def
+binder 4920:4920 <> k:39
+R4931:4936 Coq.Init.Datatypes <> option ind
+R4938:4939 Dispatch <> Wk def
+R4946:4949 Coq.Lists.List <> find def
+R4995:5000 Dispatch <> roster proj
+R5002:5002 Dispatch <> s:38 var
+binder 4956:4956 <> w:40
+R4972:4975 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4961:4967 Dispatch <> free_wk def
+R4969:4969 Dispatch <> s:38 var
+R4971:4971 Dispatch <> w:40 var
+R4976:4979 Dispatch <> qual def
+R4982:4984 Dispatch <> cap proj
+R4986:4986 Dispatch <> s:38 var
+R4989:4989 Dispatch <> w:40 var
+R4991:4991 Dispatch <> k:39 var
+def 5018:5027 <> remove_job
+R5035:5035 Coq.Numbers.BinNums <> N ind
+binder 5030:5031 <> id:41
+R5043:5046 Coq.Init.Datatypes <> list ind
+R5048:5050 Dispatch <> Job rec
+binder 5039:5039 <> q:42
+R5055:5058 Coq.Init.Datatypes <> list ind
+R5060:5062 Dispatch <> Job rec
+R5069:5074 Coq.Lists.List <> filter def
+R5109:5109 Dispatch <> q:42 var
+binder 5081:5081 <> j:43
+R5086:5089 Coq.Init.Datatypes <> negb def
+R5098:5101 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R5092:5095 Dispatch <> j_id proj
+R5097:5097 Dispatch <> j:43 var
+R5102:5103 Dispatch <> id:41 var
+def 5188:5198 <> do_dispatch
+R5205:5209 Dispatch <> State rec
+binder 5201:5201 <> s:44
+R5214:5219 Coq.Init.Datatypes <> option ind
+R5227:5230 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R5239:5239 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R5222:5226 Dispatch <> State rec
+R5234:5236 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R5231:5233 Dispatch <> Job rec
+R5237:5238 Dispatch <> Wk def
+R5253:5260 Dispatch <> pick_job def
+R5262:5262 Dispatch <> s:44 var
+R5265:5269 Dispatch <> queue proj
+R5271:5271 Dispatch <> s:44 var
+R5283:5286 Coq.Init.Datatypes <> None constr
+R5291:5294 Coq.Init.Datatypes <> None constr
+R5300:5303 Coq.Init.Datatypes <> Some constr
+R5322:5328 Dispatch <> pick_wk def
+R5330:5330 Dispatch <> s:44 var
+R5333:5337 Dispatch <> j_cls proj
+R5355:5358 Coq.Init.Datatypes <> None constr
+R5363:5366 Coq.Init.Datatypes <> None constr
+R5376:5379 Coq.Init.Datatypes <> Some constr
+R5396:5399 Coq.Init.Datatypes <> Some constr
+R5401:5401 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5536:5553 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5560:5560 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5402:5408 Dispatch <> mkState constr
+R5411:5416 Dispatch <> roster proj
+R5418:5418 Dispatch <> s:44 var
+R5422:5424 Dispatch <> cap proj
+R5426:5426 Dispatch <> s:44 var
+R5467:5470 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R5454:5454 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5456:5457 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5459:5460 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5466:5466 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5461:5463 Dispatch <> cap proj
+R5465:5465 Dispatch <> s:44 var
+R5471:5476 Dispatch <> inprog proj
+R5478:5478 Dispatch <> s:44 var
+R5506:5515 Dispatch <> remove_job def
+R5518:5521 Dispatch <> j_id proj
+R5527:5531 Dispatch <> queue proj
+R5533:5533 Dispatch <> s:44 var
+R5554:5554 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5556:5557 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5559:5559 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+def 5851:5854 <> step
+R5861:5865 Dispatch <> State rec
+binder 5857:5857 <> s:45
+R5873:5877 Dispatch <> Event ind
+binder 5869:5869 <> e:46
+R5882:5887 Coq.Init.Datatypes <> option ind
+R5889:5893 Dispatch <> State rec
+R5906:5906 Dispatch <> e:46 var
+R5917:5922 Dispatch <> Arrive constr
+R6032:6035 Coq.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R6015:6020 Dispatch <> queued def
+R6022:6022 Dispatch <> s:45 var
+R6025:6028 Dispatch <> j_id proj
+R6036:6043 Dispatch <> assigned def
+R6045:6045 Dispatch <> s:45 var
+R6048:6051 Dispatch <> j_id proj
+R6077:6080 Coq.Init.Datatypes <> Some constr
+R6083:6089 Dispatch <> mkState constr
+R6092:6097 Dispatch <> roster proj
+R6099:6099 Dispatch <> s:45 var
+R6103:6105 Dispatch <> cap proj
+R6107:6107 Dispatch <> s:45 var
+R6111:6116 Dispatch <> inprog proj
+R6118:6118 Dispatch <> s:45 var
+R6129:6132 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R6122:6126 Dispatch <> queue proj
+R6128:6128 Dispatch <> s:45 var
+R6133:6133 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6135:6135 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6061:6064 Coq.Init.Datatypes <> None constr
+R6143:6153 Dispatch <> ShiftChange constr
+R6242:6245 Coq.Init.Datatypes <> Some constr
+R6248:6254 Dispatch <> mkState constr
+R6257:6262 Dispatch <> roster proj
+R6264:6264 Dispatch <> s:45 var
+R6270:6275 Dispatch <> inprog proj
+R6277:6277 Dispatch <> s:45 var
+R6281:6285 Dispatch <> queue proj
+R6287:6287 Dispatch <> s:45 var
+R6295:6302 Dispatch <> Complete constr
+R6403:6409 Dispatch <> busy_wk def
+R6411:6411 Dispatch <> s:45 var
+R6589:6592 Coq.Init.Datatypes <> None constr
+R6426:6429 Coq.Init.Datatypes <> Some constr
+R6432:6438 Dispatch <> mkState constr
+R6441:6446 Dispatch <> roster proj
+R6448:6448 Dispatch <> s:45 var
+R6452:6454 Dispatch <> cap proj
+R6456:6456 Dispatch <> s:45 var
+R6485:6490 Coq.Lists.List <> filter def
+R6531:6536 Dispatch <> inprog proj
+R6538:6538 Dispatch <> s:45 var
+R6498:6498 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R6500:6501 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R6504:6505 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R6507:6507 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 6502:6503 <> w':48
+binder 6498:6507 <> pat:49
+R6512:6515 Coq.Init.Datatypes <> negb def
+R6520:6523 Coq.NArith.BinNat <> ::N_scope:x_'=?'_x not
+R6518:6519 Dispatch <> w':48 var
+R6568:6572 Dispatch <> queue proj
+R6574:6574 Dispatch <> s:45 var
+R6598:6605 Dispatch <> Dispatch constr
+R6689:6698 Coq.Init.Datatypes <> option_map def
+R6705:6715 Dispatch <> do_dispatch def
+R6717:6717 Dispatch <> s:45 var
+R6700:6702 Coq.Init.Datatypes <> fst def
+def 6848:6855 <> step_obs
+R6862:6866 Dispatch <> State rec
+binder 6858:6858 <> s:50
+R6874:6878 Dispatch <> Event ind
+binder 6870:6870 <> e:51
+R6883:6888 Coq.Init.Datatypes <> option ind
+R6896:6898 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R6891:6895 Dispatch <> State rec
+R6899:6904 Coq.Init.Datatypes <> option ind
+R6910:6912 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R6907:6909 Dispatch <> Job rec
+R6913:6914 Dispatch <> Wk def
+R6929:6929 Dispatch <> e:51 var
+R6940:6947 Dispatch <> Dispatch constr
+R6964:6974 Dispatch <> do_dispatch def
+R6976:6976 Dispatch <> s:50 var
+R6991:6994 Coq.Init.Datatypes <> None constr
+R6999:7002 Coq.Init.Datatypes <> None constr
+R7012:7015 Coq.Init.Datatypes <> Some constr
+R7017:7017 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7020:7021 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7024:7024 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7029:7032 Coq.Init.Datatypes <> Some constr
+R7034:7034 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7037:7038 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7046:7046 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7039:7042 Coq.Init.Datatypes <> Some constr
+R7079:7082 Dispatch <> step def
+R7084:7084 Dispatch <> s:50 var
+R7086:7086 Dispatch <> e:51 var
+R7101:7104 Coq.Init.Datatypes <> None constr
+R7109:7112 Coq.Init.Datatypes <> None constr
+R7122:7125 Coq.Init.Datatypes <> Some constr
+R7133:7136 Coq.Init.Datatypes <> Some constr
+R7138:7138 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7141:7142 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7147:7147 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7143:7146 Coq.Init.Datatypes <> None constr
+def 7178:7185 <> step_opt
+R7194:7199 Coq.Init.Datatypes <> option ind
+R7201:7205 Dispatch <> State rec
+binder 7188:7190 <> acc:53
+R7213:7217 Dispatch <> Event ind
+binder 7209:7209 <> e:54
+R7222:7227 Coq.Init.Datatypes <> option ind
+R7229:7233 Dispatch <> State rec
+R7246:7248 Dispatch <> acc:53 var
+R7259:7262 Coq.Init.Datatypes <> Some constr
+R7269:7272 Dispatch <> step def
+R7276:7276 Dispatch <> e:54 var
+R7282:7285 Coq.Init.Datatypes <> None constr
+R7290:7293 Coq.Init.Datatypes <> None constr
+def 7314:7316 <> run
+R7323:7326 Coq.Init.Datatypes <> list ind
+R7328:7332 Dispatch <> Event ind
+binder 7319:7319 <> t:56
+R7340:7344 Dispatch <> State rec
+binder 7336:7336 <> s:57
+R7349:7354 Coq.Init.Datatypes <> option ind
+R7356:7360 Dispatch <> State rec
+R7367:7375 Coq.Lists.List <> fold_left def
+R7389:7392 Coq.Init.Datatypes <> Some constr
+R7394:7394 Dispatch <> s:57 var
+R7386:7386 Dispatch <> t:56 var
+R7377:7384 Dispatch <> step_opt def
+def 7410:7413 <> init
+R7420:7423 Coq.Init.Datatypes <> list ind
+R7425:7426 Dispatch <> Wk def
+binder 7416:7416 <> r:58
+R7434:7436 Dispatch <> Cap def
+binder 7430:7430 <> c:59
+R7441:7445 Dispatch <> State rec
+R7450:7456 Dispatch <> mkState constr
+R7458:7458 Dispatch <> r:58 var
+R7460:7460 Dispatch <> c:59 var
+R7462:7463 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R7465:7466 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 7584:7590 <> summary
+R7597:7601 Dispatch <> State rec
+binder 7593:7593 <> s:60
+R7606:7606 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R7619:7623 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R7630:7630 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R7607:7610 Coq.Init.Datatypes <> list ind
+R7614:7616 Coq.Init.Datatypes <> ::type_scope:x_'*'_x not
+R7613:7613 Coq.Numbers.BinNums <> N ind
+R7617:7617 Coq.Numbers.BinNums <> N ind
+R7624:7627 Coq.Init.Datatypes <> list ind
+R7629:7629 Coq.Numbers.BinNums <> N ind
+R7637:7637 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7684:7685 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7704:7704 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7638:7640 Coq.Lists.List <> map def
+R7675:7680 Dispatch <> inprog proj
+R7682:7682 Dispatch <> s:60 var
+R7648:7648 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7650:7651 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7653:7654 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7656:7656 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 7652:7652 <> w:61
+binder 7649:7649 <> j:62
+binder 7648:7656 <> pat:63
+R7661:7661 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7668:7669 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7671:7671 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R7662:7665 Dispatch <> j_id proj
+R7667:7667 Dispatch <> j:62 var
+R7670:7670 Dispatch <> w:61 var
+R7686:7688 Coq.Lists.List <> map def
+R7696:7700 Dispatch <> queue proj
+R7702:7702 Dispatch <> s:60 var
+R7690:7693 Dispatch <> j_id proj
+def 7965:7969 <> q_ids
+R7977:7981 Dispatch <> State rec
+binder 7973:7973 <> s:64
+R7986:7989 Coq.Init.Datatypes <> list ind
+R7991:7991 Coq.Numbers.BinNums <> N ind
+R7996:7998 Coq.Lists.List <> map def
+R8006:8010 Dispatch <> queue proj
+R8012:8012 Dispatch <> s:64 var
+R8000:8003 Dispatch <> j_id proj
+def 8027:8032 <> ip_ids
+R8039:8043 Dispatch <> State rec
+binder 8035:8035 <> s:65
+R8048:8051 Coq.Init.Datatypes <> list ind
+R8053:8053 Coq.Numbers.BinNums <> N ind
+R8058:8060 Coq.Lists.List <> map def
+R8090:8095 Dispatch <> inprog proj
+R8097:8097 Dispatch <> s:65 var
+R8068:8068 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8070:8071 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8073:8074 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8076:8076 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 8069:8069 <> j:66
+binder 8068:8076 <> pat:67
+R8081:8084 Dispatch <> j_id proj
+R8086:8086 Dispatch <> j:66 var
+def 8112:8117 <> ip_wks
+R8124:8128 Dispatch <> State rec
+binder 8120:8120 <> s:68
+R8133:8136 Coq.Init.Datatypes <> list ind
+R8138:8138 Coq.Numbers.BinNums <> N ind
+R8143:8145 Coq.Lists.List <> map def
+R8170:8175 Dispatch <> inprog proj
+R8177:8177 Dispatch <> s:68 var
+R8153:8153 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8155:8156 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8158:8159 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8161:8161 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 8157:8157 <> w:69
+binder 8153:8161 <> pat:70
+R8166:8166 Dispatch <> w:69 var
+rec 8189:8191 <> Inv
+proj 8219:8234 <> inv_roster_nodup
+proj 8258:8268 <> inv_q_nodup
+proj 8343:8354 <> inv_ip_nodup
+proj 8440:8451 <> inv_wk_nodup
+proj 8516:8523 <> inv_disj
+proj 8587:8594 <> inv_qual
+proj 8743:8755 <> inv_in_roster
+R8198:8202 Dispatch <> State rec
+binder 8194:8194 <> s:71
+R8238:8242 Coq.Lists.List <> NoDup ind
+R8245:8250 Dispatch <> roster proj
+R8252:8252 Dispatch <> s:71 var
+R8277:8281 Coq.Lists.List <> NoDup ind
+R8284:8288 Dispatch <> q_ids def
+R8290:8290 Dispatch <> s:71 var
+R8362:8366 Coq.Lists.List <> NoDup ind
+R8369:8374 Dispatch <> ip_ids def
+R8376:8376 Dispatch <> s:71 var
+R8459:8463 Coq.Lists.List <> NoDup ind
+R8466:8471 Dispatch <> ip_wks def
+R8473:8473 Dispatch <> s:71 var
+binder 8542:8543 <> id:77
+R8561:8564 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8546:8547 Coq.Lists.List <> In def
+R8553:8557 Dispatch <> q_ids def
+R8559:8559 Dispatch <> s:71 var
+R8549:8550 Dispatch <> id:77 var
+R8565:8566 Coq.Init.Logic <> ::type_scope:'~'_x not
+R8567:8568 Coq.Lists.List <> In def
+R8574:8579 Dispatch <> ip_ids def
+R8581:8581 Dispatch <> s:71 var
+R8570:8571 Dispatch <> id:77 var
+binder 8613:8613 <> j:79
+binder 8615:8615 <> w:80
+binder 8617:8617 <> c:81
+R8643:8669 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8620:8621 Coq.Lists.List <> In def
+R8634:8639 Dispatch <> inprog proj
+R8641:8641 Dispatch <> s:71 var
+R8623:8623 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8625:8626 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8628:8629 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8631:8631 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8624:8624 Dispatch <> j:79 var
+R8627:8627 Dispatch <> w:80 var
+R8630:8630 Dispatch <> c:81 var
+R8688:8690 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8670:8673 Dispatch <> qual def
+R8675:8675 Dispatch <> c:81 var
+R8677:8677 Dispatch <> w:80 var
+R8680:8684 Dispatch <> j_cls proj
+R8686:8686 Dispatch <> j:79 var
+R8691:8694 Coq.Init.Datatypes <> true constr
+binder 8769:8769 <> j:83
+binder 8771:8771 <> w:84
+binder 8773:8773 <> c:85
+R8799:8802 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8776:8777 Coq.Lists.List <> In def
+R8790:8795 Dispatch <> inprog proj
+R8797:8797 Dispatch <> s:71 var
+R8779:8779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8781:8782 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8784:8785 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8787:8787 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8780:8780 Dispatch <> j:83 var
+R8783:8783 Dispatch <> w:84 var
+R8786:8786 Dispatch <> c:85 var
+R8803:8804 Coq.Lists.List <> In def
+R8809:8814 Dispatch <> roster proj
+R8816:8816 Dispatch <> s:71 var
+R8806:8806 Dispatch <> w:84 var
+prf 9074:9083 <> NoDup_snoc
+binder 9095:9095 <> A:87
+R9110:9113 Coq.Init.Datatypes <> list ind
+R9115:9115 Dispatch <> A:87 var
+binder 9106:9106 <> l:88
+R9123:9123 Dispatch <> A:87 var
+binder 9119:9119 <> x:89
+R9136:9139 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9129:9133 Coq.Lists.List <> NoDup ind
+R9135:9135 Dispatch <> l:88 var
+R9148:9151 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9140:9141 Coq.Init.Logic <> ::type_scope:'~'_x not
+R9142:9143 Coq.Lists.List <> In def
+R9147:9147 Dispatch <> l:88 var
+R9145:9145 Dispatch <> x:89 var
+R9152:9156 Coq.Lists.List <> NoDup ind
+R9160:9163 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R9159:9159 Dispatch <> l:88 var
+R9164:9164 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R9166:9166 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R9165:9165 Dispatch <> x:89 var
+R9350:9358 Coq.Lists.List <> in_app_or thm
+R9350:9358 Coq.Lists.List <> in_app_or thm
+prf 9529:9544 <> NoDup_map_filter
+binder 9556:9556 <> A:90
+binder 9558:9558 <> B:91
+R9574:9577 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9573:9573 Dispatch <> A:90 var
+R9578:9578 Dispatch <> B:91 var
+binder 9569:9569 <> g:92
+R9587:9590 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9586:9586 Dispatch <> A:90 var
+R9591:9594 Coq.Init.Datatypes <> bool ind
+binder 9582:9582 <> P:93
+R9602:9605 Coq.Init.Datatypes <> list ind
+R9607:9607 Dispatch <> A:90 var
+binder 9598:9598 <> l:94
+R9628:9631 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9613:9617 Coq.Lists.List <> NoDup ind
+R9620:9622 Coq.Lists.List <> map def
+R9626:9626 Dispatch <> l:94 var
+R9624:9624 Dispatch <> g:92 var
+R9632:9636 Coq.Lists.List <> NoDup ind
+R9639:9641 Coq.Lists.List <> map def
+R9646:9651 Coq.Lists.List <> filter def
+R9655:9655 Dispatch <> l:94 var
+R9653:9653 Dispatch <> P:93 var
+R9643:9643 Dispatch <> g:92 var
+R9881:9890 Coq.Lists.List <> in_map_iff thm
+R9881:9890 Coq.Lists.List <> in_map_iff thm
+R9942:9950 Coq.Lists.List <> filter_In thm
+R9942:9950 Coq.Lists.List <> filter_In thm
+R9986:9995 Coq.Lists.List <> in_map_iff thm
+R9986:9995 Coq.Lists.List <> in_map_iff thm
+prf 10038:10049 <> find_some_ex
+binder 10061:10061 <> A:95
+R10077:10080 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10076:10076 Dispatch <> A:95 var
+R10081:10084 Coq.Init.Datatypes <> bool ind
+binder 10072:10072 <> f:96
+R10092:10095 Coq.Init.Datatypes <> list ind
+R10097:10097 Dispatch <> A:95 var
+binder 10088:10088 <> l:97
+R10103:10103 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10134:10138 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10104:10110 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R10112:10113 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 10111:10111 <> x:98
+R10120:10123 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R10114:10115 Coq.Lists.List <> In def
+R10119:10119 Dispatch <> l:97 var
+R10117:10117 Dispatch <> x:98 var
+R10127:10129 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10124:10124 Dispatch <> f:96 var
+R10126:10126 Dispatch <> x:98 var
+R10130:10133 Coq.Init.Datatypes <> true constr
+R10139:10145 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R10147:10148 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 10146:10146 <> y:99
+R10157:10159 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10149:10152 Coq.Lists.List <> find def
+R10156:10156 Dispatch <> l:97 var
+R10154:10154 Dispatch <> f:96 var
+R10160:10163 Coq.Init.Datatypes <> Some constr
+R10165:10165 Dispatch <> y:99 var
+prf 10404:10414 <> busy_wk_iff
+binder 10425:10425 <> s:100
+binder 10427:10427 <> w:101
+R10448:10452 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R10441:10443 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10430:10436 Dispatch <> busy_wk def
+R10438:10438 Dispatch <> s:100 var
+R10440:10440 Dispatch <> w:101 var
+R10444:10447 Coq.Init.Datatypes <> true constr
+R10453:10454 Coq.Lists.List <> In def
+R10459:10464 Dispatch <> ip_wks def
+R10466:10466 Dispatch <> s:100 var
+R10456:10456 Dispatch <> w:101 var
+R10498:10504 Dispatch <> busy_wk def
+R10507:10512 Dispatch <> ip_wks def
+R10523:10536 Coq.Lists.List <> existsb_exists thm
+R10523:10536 Coq.Lists.List <> existsb_exists thm
+R10523:10536 Coq.Lists.List <> existsb_exists thm
+R10587:10594 Coq.NArith.BinNat N eqb_eq thm
+R10587:10594 Coq.NArith.BinNat N eqb_eq thm
+R10624:10633 Coq.Lists.List <> in_map_iff thm
+R10624:10633 Coq.Lists.List <> in_map_iff thm
+R10643:10643 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10645:10646 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10648:10649 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10651:10651 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10643:10643 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10645:10646 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10648:10649 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10651:10651 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10682:10691 Coq.Lists.List <> in_map_iff thm
+R10682:10691 Coq.Lists.List <> in_map_iff thm
+R10776:10776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10778:10779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10781:10782 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10784:10784 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10776:10776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10778:10779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10781:10782 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10784:10784 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R10806:10815 Coq.NArith.BinNat N eqb_refl thm
+R10806:10815 Coq.NArith.BinNat N eqb_refl thm
+prf 10830:10840 <> free_wk_iff
+binder 10851:10851 <> s:102
+binder 10853:10853 <> w:103
+R10874:10878 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R10867:10869 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10856:10862 Dispatch <> free_wk def
+R10864:10864 Dispatch <> s:102 var
+R10866:10866 Dispatch <> w:103 var
+R10870:10873 Coq.Init.Datatypes <> true constr
+R10879:10880 Coq.Init.Logic <> ::type_scope:'~'_x not
+R10881:10882 Coq.Lists.List <> In def
+R10887:10892 Dispatch <> ip_wks def
+R10894:10894 Dispatch <> s:102 var
+R10884:10884 Dispatch <> w:103 var
+R10926:10932 Dispatch <> free_wk def
+R10943:10955 Coq.Bool.Bool <> negb_true_iff thm
+R10943:10955 Coq.Bool.Bool <> negb_true_iff thm
+R10943:10955 Coq.Bool.Bool <> negb_true_iff thm
+R10990:11000 Dispatch <> busy_wk_iff thm
+R10990:11000 Dispatch <> busy_wk_iff thm
+R11070:11076 Dispatch <> busy_wk def
+R11070:11076 Dispatch <> busy_wk def
+R11106:11116 Dispatch <> busy_wk_iff thm
+R11106:11116 Dispatch <> busy_wk_iff thm
+prf 11151:11160 <> queued_iff
+binder 11171:11171 <> s:104
+binder 11173:11174 <> id:105
+R11195:11199 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R11188:11190 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11177:11182 Dispatch <> queued def
+R11184:11184 Dispatch <> s:104 var
+R11186:11187 Dispatch <> id:105 var
+R11191:11194 Coq.Init.Datatypes <> true constr
+R11200:11201 Coq.Lists.List <> In def
+R11207:11211 Dispatch <> q_ids def
+R11213:11213 Dispatch <> s:104 var
+R11203:11204 Dispatch <> id:105 var
+R11246:11251 Dispatch <> queued def
+R11254:11258 Dispatch <> q_ids def
+R11269:11282 Coq.Lists.List <> existsb_exists thm
+R11269:11282 Coq.Lists.List <> existsb_exists thm
+R11269:11282 Coq.Lists.List <> existsb_exists thm
+R11324:11331 Coq.NArith.BinNat N eqb_eq thm
+R11324:11331 Coq.NArith.BinNat N eqb_eq thm
+R11361:11370 Coq.Lists.List <> in_map_iff thm
+R11361:11370 Coq.Lists.List <> in_map_iff thm
+R11411:11420 Coq.Lists.List <> in_map_iff thm
+R11411:11420 Coq.Lists.List <> in_map_iff thm
+R11504:11513 Coq.NArith.BinNat N eqb_refl thm
+R11504:11513 Coq.NArith.BinNat N eqb_refl thm
+prf 11528:11539 <> assigned_iff
+binder 11550:11550 <> s:106
+binder 11552:11553 <> id:107
+R11576:11580 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R11569:11571 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11556:11563 Dispatch <> assigned def
+R11565:11565 Dispatch <> s:106 var
+R11567:11568 Dispatch <> id:107 var
+R11572:11575 Coq.Init.Datatypes <> true constr
+R11581:11582 Coq.Lists.List <> In def
+R11588:11593 Dispatch <> ip_ids def
+R11595:11595 Dispatch <> s:106 var
+R11584:11585 Dispatch <> id:107 var
+R11628:11635 Dispatch <> assigned def
+R11638:11643 Dispatch <> ip_ids def
+R11654:11667 Coq.Lists.List <> existsb_exists thm
+R11654:11667 Coq.Lists.List <> existsb_exists thm
+R11654:11667 Coq.Lists.List <> existsb_exists thm
+R11717:11724 Coq.NArith.BinNat N eqb_eq thm
+R11717:11724 Coq.NArith.BinNat N eqb_eq thm
+R11754:11763 Coq.Lists.List <> in_map_iff thm
+R11754:11763 Coq.Lists.List <> in_map_iff thm
+R11773:11773 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11775:11776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11778:11779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11781:11781 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11773:11773 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11775:11776 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11778:11779 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11781:11781 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11812:11821 Coq.Lists.List <> in_map_iff thm
+R11812:11821 Coq.Lists.List <> in_map_iff thm
+R11905:11905 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11907:11908 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11910:11911 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11913:11913 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11905:11905 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11907:11908 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11910:11911 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11913:11913 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R11935:11944 Coq.NArith.BinNat N eqb_refl thm
+R11935:11944 Coq.NArith.BinNat N eqb_refl thm
+prf 11959:11971 <> remove_job_in
+binder 11982:11983 <> id:108
+binder 11985:11985 <> q:109
+binder 11987:11987 <> j:110
+R12014:12017 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11992:11993 Coq.Lists.List <> In def
+R11998:12007 Dispatch <> remove_job def
+R12009:12010 Dispatch <> id:108 var
+R12012:12012 Dispatch <> q:109 var
+R11995:11995 Dispatch <> j:110 var
+R12024:12027 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R12018:12019 Coq.Lists.List <> In def
+R12023:12023 Dispatch <> q:109 var
+R12021:12021 Dispatch <> j:110 var
+R12035:12038 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R12029:12032 Dispatch <> j_id proj
+R12034:12034 Dispatch <> j:110 var
+R12039:12040 Dispatch <> id:108 var
+R12081:12090 Dispatch <> remove_job def
+R12106:12114 Coq.Lists.List <> filter_In thm
+R12106:12114 Coq.Lists.List <> filter_In thm
+R12173:12185 Coq.Bool.Bool <> negb_true_iff thm
+R12173:12185 Coq.Bool.Bool <> negb_true_iff thm
+R12200:12208 Coq.NArith.BinNat N eqb_neq thm
+R12200:12208 Coq.NArith.BinNat N eqb_neq thm
+prf 12235:12250 <> dispatchable_iff
+binder 12261:12261 <> s:111
+binder 12263:12263 <> j:112
+R12291:12297 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R12284:12286 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12268:12279 Dispatch <> dispatchable def
+R12281:12281 Dispatch <> s:111 var
+R12283:12283 Dispatch <> j:112 var
+R12287:12290 Coq.Init.Datatypes <> true constr
+R12298:12304 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R12306:12307 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 12305:12305 <> w:113
+R12323:12326 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R12308:12309 Coq.Lists.List <> In def
+R12314:12319 Dispatch <> roster proj
+R12321:12321 Dispatch <> s:111 var
+R12311:12311 Dispatch <> w:113 var
+R12345:12348 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R12338:12340 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12327:12333 Dispatch <> free_wk def
+R12335:12335 Dispatch <> s:111 var
+R12337:12337 Dispatch <> w:113 var
+R12341:12344 Coq.Init.Datatypes <> true constr
+R12373:12375 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12349:12352 Dispatch <> qual def
+R12355:12357 Dispatch <> cap proj
+R12359:12359 Dispatch <> s:111 var
+R12362:12362 Dispatch <> w:113 var
+R12365:12369 Dispatch <> j_cls proj
+R12371:12371 Dispatch <> j:112 var
+R12376:12379 Coq.Init.Datatypes <> true constr
+R12410:12421 Dispatch <> dispatchable def
+R12432:12445 Coq.Lists.List <> existsb_exists thm
+R12432:12445 Coq.Lists.List <> existsb_exists thm
+R12432:12445 Coq.Lists.List <> existsb_exists thm
+R12485:12497 Coq.Bool.Bool <> andb_true_iff thm
+R12485:12497 Coq.Bool.Bool <> andb_true_iff thm
+R12585:12597 Coq.Bool.Bool <> andb_true_iff thm
+R12585:12597 Coq.Bool.Bool <> andb_true_iff thm
+prf 12868:12880 <> pick_job_none
+binder 12891:12891 <> s:114
+binder 12893:12893 <> q:115
+R12917:12920 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12910:12912 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12898:12905 Dispatch <> pick_job def
+R12907:12907 Dispatch <> s:114 var
+R12909:12909 Dispatch <> q:115 var
+R12913:12916 Coq.Init.Datatypes <> None constr
+binder 12928:12929 <> j':116
+R12939:12942 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R12932:12933 Coq.Lists.List <> In def
+R12938:12938 Dispatch <> q:115 var
+R12935:12936 Dispatch <> j':116 var
+R12960:12962 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12943:12954 Dispatch <> dispatchable def
+R12956:12956 Dispatch <> s:114 var
+R12958:12959 Dispatch <> j':116 var
+R12963:12967 Coq.Init.Datatypes <> false constr
+R13082:13093 Dispatch <> dispatchable def
+R13082:13093 Dispatch <> dispatchable def
+R13124:13131 Dispatch <> pick_job def
+R13124:13131 Dispatch <> pick_job def
+R13174:13178 Coq.NArith.BinNat N ltb def
+R13181:13186 Dispatch <> j_prio proj
+R13193:13198 Dispatch <> j_prio proj
+R13174:13178 Coq.NArith.BinNat N ltb def
+R13181:13186 Dispatch <> j_prio proj
+R13193:13198 Dispatch <> j_prio proj
+prf 13291:13306 <> pick_job_some_ex
+binder 13317:13317 <> s:117
+binder 13319:13319 <> q:118
+R13324:13324 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13368:13374 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13325:13331 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R13333:13334 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 13332:13332 <> j:119
+R13341:13344 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R13335:13336 Coq.Lists.List <> In def
+R13340:13340 Dispatch <> q:118 var
+R13338:13338 Dispatch <> j:119 var
+R13361:13363 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13345:13356 Dispatch <> dispatchable def
+R13358:13358 Dispatch <> s:117 var
+R13360:13360 Dispatch <> j:119 var
+R13364:13367 Coq.Init.Datatypes <> true constr
+R13375:13381 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R13384:13385 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 13382:13383 <> j':120
+R13398:13400 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13386:13393 Dispatch <> pick_job def
+R13395:13395 Dispatch <> s:117 var
+R13397:13397 Dispatch <> q:118 var
+R13401:13404 Coq.Init.Datatypes <> Some constr
+R13406:13407 Dispatch <> j':120 var
+R13520:13531 Dispatch <> dispatchable def
+R13520:13531 Dispatch <> dispatchable def
+R13563:13570 Dispatch <> pick_job def
+R13563:13570 Dispatch <> pick_job def
+R13607:13611 Coq.NArith.BinNat N ltb def
+R13614:13619 Dispatch <> j_prio proj
+R13626:13631 Dispatch <> j_prio proj
+R13607:13611 Coq.NArith.BinNat N ltb def
+R13614:13619 Dispatch <> j_prio proj
+R13626:13631 Dispatch <> j_prio proj
+prf 13869:13881 <> pick_job_spec
+binder 13892:13892 <> s:121
+binder 13894:13894 <> q:122
+binder 13896:13896 <> j:123
+R13922:13927 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13913:13915 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13901:13908 Dispatch <> pick_job def
+R13910:13910 Dispatch <> s:121 var
+R13912:13912 Dispatch <> q:122 var
+R13916:13919 Coq.Init.Datatypes <> Some constr
+R13921:13921 Dispatch <> j:123 var
+R13928:13934 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R13943:13944 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 13935:13937 <> pre:124
+binder 13939:13942 <> post:125
+R13965:13972 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R13946:13948 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13945:13945 Dispatch <> q:122 var
+R13952:13955 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R13949:13951 Dispatch <> pre:124 var
+R13957:13960 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R13956:13956 Dispatch <> j:123 var
+R13961:13964 Dispatch <> post:125 var
+R13996:14003 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R13989:13991 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13973:13984 Dispatch <> dispatchable def
+R13986:13986 Dispatch <> s:121 var
+R13988:13988 Dispatch <> j:123 var
+R13992:13995 Coq.Init.Datatypes <> true constr
+R14004:14004 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14081:14090 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14169:14169 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 14012:14013 <> j':126
+R14025:14028 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14016:14017 Coq.Lists.List <> In def
+R14022:14024 Dispatch <> pre:124 var
+R14019:14020 Dispatch <> j':126 var
+R14053:14056 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14046:14048 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14029:14040 Dispatch <> dispatchable def
+R14042:14042 Dispatch <> s:121 var
+R14044:14045 Dispatch <> j':126 var
+R14049:14052 Coq.Init.Datatypes <> true constr
+R14067:14069 Coq.NArith.BinNat <> ::N_scope:x_'<'_x not
+R14058:14063 Dispatch <> j_prio proj
+R14065:14066 Dispatch <> j':126 var
+R14070:14075 Dispatch <> j_prio proj
+R14077:14077 Dispatch <> j:123 var
+binder 14098:14099 <> j':127
+R14112:14115 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14102:14103 Coq.Lists.List <> In def
+R14108:14111 Dispatch <> post:125 var
+R14105:14106 Dispatch <> j':127 var
+R14140:14143 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14133:14135 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14116:14127 Dispatch <> dispatchable def
+R14129:14129 Dispatch <> s:121 var
+R14131:14132 Dispatch <> j':127 var
+R14136:14139 Coq.Init.Datatypes <> true constr
+R14154:14157 Coq.NArith.BinNat <> ::N_scope:x_'<='_x not
+R14145:14150 Dispatch <> j_prio proj
+R14152:14153 Dispatch <> j':127 var
+R14158:14163 Dispatch <> j_prio proj
+R14165:14165 Dispatch <> j:123 var
+R14279:14290 Dispatch <> dispatchable def
+R14279:14290 Dispatch <> dispatchable def
+R14322:14329 Dispatch <> pick_job def
+R14322:14329 Dispatch <> pick_job def
+R14447:14453 Coq.Init.Logic <> eq_refl constr
+R14447:14453 Coq.Init.Logic <> eq_refl constr
+R14527:14531 Coq.NArith.BinNat N ltb def
+R14534:14539 Dispatch <> j_prio proj
+R14546:14551 Dispatch <> j_prio proj
+R14527:14531 Coq.NArith.BinNat N ltb def
+R14534:14539 Dispatch <> j_prio proj
+R14546:14551 Dispatch <> j_prio proj
+R14659:14662 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R14659:14662 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R14808:14815 Coq.NArith.BinNat N ltb_lt thm
+R14808:14815 Coq.NArith.BinNat N ltb_lt thm
+R14989:14996 Coq.NArith.BinNat N ltb_ge thm
+R14989:14996 Coq.NArith.BinNat N ltb_ge thm
+R15022:15023 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R15030:15033 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R15035:15038 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15022:15023 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R15030:15033 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R15035:15038 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15162:15170 Coq.Lists.List <> in_app_or thm
+R15162:15170 Coq.Lists.List <> in_app_or thm
+R15283:15294 Coq.NArith.BinNat N lt_le_incl thm
+R15301:15313 Coq.NArith.BinNat N lt_le_trans thm
+R15283:15294 Coq.NArith.BinNat N lt_le_incl thm
+R15301:15313 Coq.NArith.BinNat N lt_le_trans thm
+R15417:15426 Coq.NArith.BinNat N le_trans thm
+R15417:15426 Coq.NArith.BinNat N le_trans thm
+R15484:15485 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R15484:15485 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R15618:15630 Dispatch <> pick_job_none thm
+R15618:15630 Dispatch <> pick_job_none thm
+R15768:15771 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15768:15771 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+prf 15932:15943 <> pick_wk_spec
+binder 15954:15954 <> s:128
+binder 15956:15956 <> k:129
+binder 15958:15958 <> w:130
+R15983:15988 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15974:15976 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15963:15969 Dispatch <> pick_wk def
+R15971:15971 Dispatch <> s:128 var
+R15973:15973 Dispatch <> k:129 var
+R15977:15980 Coq.Init.Datatypes <> Some constr
+R15982:15982 Dispatch <> w:130 var
+R16004:16007 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R15989:15990 Coq.Lists.List <> In def
+R15995:16000 Dispatch <> roster proj
+R16002:16002 Dispatch <> s:128 var
+R15992:15992 Dispatch <> w:130 var
+R16026:16029 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16019:16021 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16008:16014 Dispatch <> free_wk def
+R16016:16016 Dispatch <> s:128 var
+R16018:16018 Dispatch <> w:130 var
+R16022:16025 Coq.Init.Datatypes <> true constr
+R16046:16048 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16030:16033 Dispatch <> qual def
+R16036:16038 Dispatch <> cap proj
+R16040:16040 Dispatch <> s:128 var
+R16043:16043 Dispatch <> w:130 var
+R16045:16045 Dispatch <> k:129 var
+R16049:16052 Coq.Init.Datatypes <> true constr
+R16087:16093 Dispatch <> pick_wk def
+R16107:16115 Coq.Lists.List <> find_some thm
+R16107:16115 Coq.Lists.List <> find_some thm
+R16155:16167 Coq.Bool.Bool <> andb_true_iff thm
+R16155:16167 Coq.Bool.Bool <> andb_true_iff thm
+prf 16195:16209 <> pick_wk_some_ex
+binder 16220:16220 <> s:131
+binder 16222:16222 <> k:132
+R16227:16227 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16302:16308 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16228:16234 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16236:16237 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16235:16235 <> w:133
+R16253:16256 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16238:16239 Coq.Lists.List <> In def
+R16244:16249 Dispatch <> roster proj
+R16251:16251 Dispatch <> s:131 var
+R16241:16241 Dispatch <> w:133 var
+R16275:16278 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16268:16270 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16257:16263 Dispatch <> free_wk def
+R16265:16265 Dispatch <> s:131 var
+R16267:16267 Dispatch <> w:133 var
+R16271:16274 Coq.Init.Datatypes <> true constr
+R16295:16297 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16279:16282 Dispatch <> qual def
+R16285:16287 Dispatch <> cap proj
+R16289:16289 Dispatch <> s:131 var
+R16292:16292 Dispatch <> w:133 var
+R16294:16294 Dispatch <> k:132 var
+R16298:16301 Coq.Init.Datatypes <> true constr
+R16309:16315 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16318:16319 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16316:16317 <> w':134
+R16331:16333 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16320:16326 Dispatch <> pick_wk def
+R16328:16328 Dispatch <> s:131 var
+R16330:16330 Dispatch <> k:132 var
+R16334:16337 Coq.Init.Datatypes <> Some constr
+R16339:16340 Dispatch <> w':134 var
+R16373:16379 Dispatch <> pick_wk def
+R16388:16399 Dispatch <> find_some_ex thm
+R16388:16399 Dispatch <> find_some_ex thm
+R16468:16480 Coq.Bool.Bool <> andb_true_iff thm
+R16468:16480 Coq.Bool.Bool <> andb_true_iff thm
+prf 16866:16878 <> dispatch_spec
+binder 16889:16889 <> s:135
+binder 16891:16892 <> s':136
+R16922:16927 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16912:16914 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16897:16900 Dispatch <> step def
+R16902:16902 Dispatch <> s:135 var
+R16904:16911 Dispatch <> Dispatch constr
+R16915:16918 Coq.Init.Datatypes <> Some constr
+R16920:16921 Dispatch <> s':136 var
+R16928:16934 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R16947:16952 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 16935:16935 <> j:137
+binder 16937:16937 <> w:138
+binder 16939:16941 <> pre:139
+binder 16943:16946 <> post:140
+R16979:16986 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16960:16962 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16953:16957 Dispatch <> queue proj
+R16959:16959 Dispatch <> s:135 var
+R16966:16969 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R16963:16965 Dispatch <> pre:139 var
+R16971:16974 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R16970:16970 Dispatch <> j:137 var
+R16975:16978 Dispatch <> post:140 var
+R17095:17102 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R16989:16991 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16987:16988 Dispatch <> s':136 var
+R16992:16998 Dispatch <> mkState constr
+R17001:17006 Dispatch <> roster proj
+R17008:17008 Dispatch <> s:135 var
+R17012:17014 Dispatch <> cap proj
+R17016:17016 Dispatch <> s:135 var
+R17033:17036 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R17020:17020 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17022:17023 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17025:17026 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17032:17032 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R17021:17021 Dispatch <> j:137 var
+R17024:17024 Dispatch <> w:138 var
+R17027:17029 Dispatch <> cap proj
+R17031:17031 Dispatch <> s:135 var
+R17037:17042 Dispatch <> inprog proj
+R17044:17044 Dispatch <> s:135 var
+R17065:17074 Dispatch <> remove_job def
+R17077:17080 Dispatch <> j_id proj
+R17082:17082 Dispatch <> j:137 var
+R17086:17090 Dispatch <> queue proj
+R17092:17092 Dispatch <> s:135 var
+R17117:17124 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17103:17104 Coq.Lists.List <> In def
+R17109:17113 Dispatch <> queue proj
+R17115:17115 Dispatch <> s:135 var
+R17106:17106 Dispatch <> j:137 var
+R17148:17155 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17141:17143 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17125:17136 Dispatch <> dispatchable def
+R17138:17138 Dispatch <> s:135 var
+R17140:17140 Dispatch <> j:137 var
+R17144:17147 Coq.Init.Datatypes <> true constr
+R17171:17174 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17156:17157 Coq.Lists.List <> In def
+R17162:17167 Dispatch <> roster proj
+R17169:17169 Dispatch <> s:135 var
+R17159:17159 Dispatch <> w:138 var
+R17193:17196 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17186:17188 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17175:17181 Dispatch <> free_wk def
+R17183:17183 Dispatch <> s:135 var
+R17185:17185 Dispatch <> w:138 var
+R17189:17192 Coq.Init.Datatypes <> true constr
+R17228:17235 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17221:17223 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17197:17200 Dispatch <> qual def
+R17203:17205 Dispatch <> cap proj
+R17207:17207 Dispatch <> s:135 var
+R17210:17210 Dispatch <> w:138 var
+R17213:17217 Dispatch <> j_cls proj
+R17219:17219 Dispatch <> j:137 var
+R17224:17227 Coq.Init.Datatypes <> true constr
+R17236:17236 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17313:17322 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17401:17401 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 17244:17245 <> j':141
+R17257:17260 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17248:17249 Coq.Lists.List <> In def
+R17254:17256 Dispatch <> pre:139 var
+R17251:17252 Dispatch <> j':141 var
+R17285:17288 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17278:17280 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17261:17272 Dispatch <> dispatchable def
+R17274:17274 Dispatch <> s:135 var
+R17276:17277 Dispatch <> j':141 var
+R17281:17284 Coq.Init.Datatypes <> true constr
+R17299:17301 Coq.NArith.BinNat <> ::N_scope:x_'<'_x not
+R17290:17295 Dispatch <> j_prio proj
+R17297:17298 Dispatch <> j':141 var
+R17302:17307 Dispatch <> j_prio proj
+R17309:17309 Dispatch <> j:137 var
+binder 17330:17331 <> j':142
+R17344:17347 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17334:17335 Coq.Lists.List <> In def
+R17340:17343 Dispatch <> post:140 var
+R17337:17338 Dispatch <> j':142 var
+R17372:17375 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17365:17367 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17348:17359 Dispatch <> dispatchable def
+R17361:17361 Dispatch <> s:135 var
+R17363:17364 Dispatch <> j':142 var
+R17368:17371 Coq.Init.Datatypes <> true constr
+R17386:17389 Coq.NArith.BinNat <> ::N_scope:x_'<='_x not
+R17377:17382 Dispatch <> j_prio proj
+R17384:17385 Dispatch <> j':142 var
+R17390:17395 Dispatch <> j_prio proj
+R17397:17397 Dispatch <> j:137 var
+R17435:17438 Dispatch <> step def
+R17441:17451 Dispatch <> do_dispatch def
+R17471:17478 Dispatch <> pick_job def
+R17483:17487 Dispatch <> queue proj
+R17471:17478 Dispatch <> pick_job def
+R17483:17487 Dispatch <> queue proj
+R17533:17545 Dispatch <> pick_job_spec thm
+R17533:17545 Dispatch <> pick_job_spec thm
+R17616:17622 Dispatch <> pick_wk def
+R17627:17631 Dispatch <> j_cls proj
+R17616:17622 Dispatch <> pick_wk def
+R17627:17631 Dispatch <> j_cls proj
+R17675:17690 Dispatch <> dispatchable_iff thm
+R17675:17690 Dispatch <> dispatchable_iff thm
+R17760:17774 Dispatch <> pick_wk_some_ex thm
+R17779:17783 Dispatch <> j_cls proj
+R17760:17774 Dispatch <> pick_wk_some_ex thm
+R17779:17783 Dispatch <> j_cls proj
+R17850:17861 Dispatch <> pick_wk_spec thm
+R17850:17861 Dispatch <> pick_wk_spec thm
+R18014:18022 Coq.Lists.List <> in_or_app thm
+R18014:18022 Coq.Lists.List <> in_or_app thm
+prf 18105:18122 <> step_preserves_inv
+binder 18133:18133 <> s:143
+binder 18135:18135 <> e:144
+binder 18137:18138 <> s':145
+R18148:18151 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18143:18145 Dispatch <> Inv rec
+R18147:18147 Dispatch <> s:143 var
+R18170:18173 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18160:18162 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18152:18155 Dispatch <> step def
+R18157:18157 Dispatch <> s:143 var
+R18159:18159 Dispatch <> e:144 var
+R18163:18166 Coq.Init.Datatypes <> Some constr
+R18168:18169 Dispatch <> s':145 var
+R18174:18176 Dispatch <> Inv rec
+R18178:18179 Dispatch <> s':145 var
+R18308:18311 Coq.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R18291:18296 Dispatch <> queued def
+R18301:18304 Dispatch <> j_id proj
+R18312:18319 Dispatch <> assigned def
+R18324:18327 Dispatch <> j_id proj
+R18308:18311 Coq.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R18291:18296 Dispatch <> queued def
+R18301:18304 Dispatch <> j_id proj
+R18312:18319 Dispatch <> assigned def
+R18324:18327 Dispatch <> j_id proj
+R18367:18379 Coq.Bool.Bool <> orb_false_iff thm
+R18367:18379 Coq.Bool.Bool <> orb_false_iff thm
+R18468:18472 Dispatch <> q_ids def
+R18475:18480 Dispatch <> ip_ids def
+R18483:18488 Dispatch <> ip_wks def
+R18558:18564 Coq.Lists.List <> map_app thm
+R18558:18564 Coq.Lists.List <> map_app thm
+R18558:18564 Coq.Lists.List <> map_app thm
+R18580:18589 Dispatch <> NoDup_snoc thm
+R18580:18589 Dispatch <> NoDup_snoc thm
+R18621:18630 Dispatch <> queued_iff thm
+R18621:18630 Dispatch <> queued_iff thm
+R18721:18727 Coq.Lists.List <> map_app thm
+R18721:18727 Coq.Lists.List <> map_app thm
+R18721:18727 Coq.Lists.List <> map_app thm
+R18763:18771 Coq.Lists.List <> in_app_or thm
+R18763:18771 Coq.Lists.List <> in_app_or thm
+R18897:18908 Dispatch <> assigned_iff thm
+R18897:18908 Dispatch <> assigned_iff thm
+R19085:19089 Dispatch <> q_ids def
+R19092:19097 Dispatch <> ip_ids def
+R19100:19105 Dispatch <> ip_wks def
+R19170:19176 Dispatch <> busy_wk def
+R19170:19176 Dispatch <> busy_wk def
+R19265:19269 Dispatch <> q_ids def
+R19272:19277 Dispatch <> ip_ids def
+R19280:19285 Dispatch <> ip_wks def
+R19313:19328 Dispatch <> NoDup_map_filter thm
+R19313:19328 Dispatch <> NoDup_map_filter thm
+R19349:19364 Dispatch <> NoDup_map_filter thm
+R19349:19364 Dispatch <> NoDup_map_filter thm
+R19434:19443 Coq.Lists.List <> in_map_iff thm
+R19434:19443 Coq.Lists.List <> in_map_iff thm
+R19495:19503 Coq.Lists.List <> filter_In thm
+R19495:19503 Coq.Lists.List <> filter_In thm
+R19550:19559 Coq.Lists.List <> in_map_iff thm
+R19550:19559 Coq.Lists.List <> in_map_iff thm
+R19611:19619 Coq.Lists.List <> filter_In thm
+R19611:19619 Coq.Lists.List <> filter_In thm
+R19725:19733 Coq.Lists.List <> filter_In thm
+R19725:19733 Coq.Lists.List <> filter_In thm
+R19840:19852 Dispatch <> dispatch_spec thm
+R19840:19852 Dispatch <> dispatch_spec thm
+R19987:19991 Dispatch <> q_ids def
+R19994:19999 Dispatch <> ip_ids def
+R20002:20007 Dispatch <> ip_wks def
+R20035:20050 Dispatch <> NoDup_map_filter thm
+R20035:20050 Dispatch <> NoDup_map_filter thm
+R20165:20168 Dispatch <> j_id proj
+R20165:20168 Dispatch <> j_id proj
+R20189:20198 Coq.Lists.List <> in_map_iff thm
+R20189:20198 Coq.Lists.List <> in_map_iff thm
+R20318:20328 Dispatch <> free_wk_iff thm
+R20318:20328 Dispatch <> free_wk_iff thm
+R20433:20442 Coq.Lists.List <> in_map_iff thm
+R20433:20442 Coq.Lists.List <> in_map_iff thm
+R20496:20508 Dispatch <> remove_job_in thm
+R20496:20508 Dispatch <> remove_job_in thm
+R20646:20649 Dispatch <> j_id proj
+R20646:20649 Dispatch <> j_id proj
+R20677:20686 Coq.Lists.List <> in_map_iff thm
+R20677:20686 Coq.Lists.List <> in_map_iff thm
+prf 21100:21107 <> run_none
+binder 21118:21118 <> t:146
+R21146:21148 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21121:21129 Coq.Lists.List <> fold_left def
+R21142:21145 Coq.Init.Datatypes <> None constr
+R21140:21140 Dispatch <> t:146 var
+R21131:21138 Dispatch <> step_opt def
+R21149:21152 Coq.Init.Datatypes <> None constr
+prf 21254:21270 <> run_preserves_inv
+binder 21281:21281 <> t:147
+binder 21283:21283 <> s:148
+binder 21285:21286 <> s':149
+R21296:21299 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21291:21293 Dispatch <> Inv rec
+R21295:21295 Dispatch <> s:148 var
+R21339:21342 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21329:21331 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21300:21308 Coq.Lists.List <> fold_left def
+R21322:21325 Coq.Init.Datatypes <> Some constr
+R21327:21327 Dispatch <> s:148 var
+R21319:21319 Dispatch <> t:147 var
+R21310:21317 Dispatch <> step_opt def
+R21332:21335 Coq.Init.Datatypes <> Some constr
+R21337:21338 Dispatch <> s':149 var
+R21343:21345 Dispatch <> Inv rec
+R21347:21348 Dispatch <> s':149 var
+R21489:21492 Dispatch <> step def
+R21525:21532 Dispatch <> run_none thm
+R21489:21492 Dispatch <> step def
+R21525:21532 Dispatch <> run_none thm
+R21525:21532 Dispatch <> run_none thm
+R21593:21610 Dispatch <> step_preserves_inv thm
+R21593:21610 Dispatch <> step_preserves_inv thm
+prf 21639:21646 <> init_inv
+binder 21657:21657 <> r:150
+binder 21659:21659 <> c:151
+R21669:21672 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21662:21666 Coq.Lists.List <> NoDup ind
+R21668:21668 Dispatch <> r:150 var
+R21673:21675 Dispatch <> Inv rec
+R21678:21681 Dispatch <> init def
+R21683:21683 Dispatch <> r:150 var
+R21685:21685 Dispatch <> c:151 var
+R21721:21724 Dispatch <> init def
+R21747:21751 Dispatch <> q_ids def
+R21754:21759 Dispatch <> ip_ids def
+R21762:21767 Dispatch <> ip_wks def
+prf 21989:21998 <> safe_trace
+binder 22009:22009 <> t:152
+binder 22011:22011 <> r:153
+binder 22013:22013 <> c:154
+binder 22015:22015 <> s:155
+R22027:22030 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22020:22024 Coq.Lists.List <> NoDup ind
+R22026:22026 Dispatch <> r:153 var
+R22056:22059 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22047:22049 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22031:22033 Dispatch <> run def
+R22035:22035 Dispatch <> t:152 var
+R22038:22041 Dispatch <> init def
+R22043:22043 Dispatch <> r:153 var
+R22045:22045 Dispatch <> c:154 var
+R22050:22053 Coq.Init.Datatypes <> Some constr
+R22055:22055 Dispatch <> s:155 var
+R22060:22062 Dispatch <> Inv rec
+R22064:22064 Dispatch <> s:155 var
+R22108:22110 Dispatch <> run def
+R22130:22146 Dispatch <> run_preserves_inv thm
+R22151:22154 Dispatch <> init def
+R22130:22146 Dispatch <> run_preserves_inv thm
+R22151:22154 Dispatch <> init def
+R22177:22184 Dispatch <> init_inv thm
+R22177:22184 Dispatch <> init_inv thm
+prf 22302:22314 <> no_redispatch
+binder 22325:22325 <> t:156
+binder 22327:22327 <> r:157
+binder 22329:22329 <> c:158
+binder 22331:22331 <> s:159
+R22343:22346 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22336:22340 Coq.Lists.List <> NoDup ind
+R22342:22342 Dispatch <> r:157 var
+R22372:22377 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22363:22365 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22347:22349 Dispatch <> run def
+R22351:22351 Dispatch <> t:156 var
+R22354:22357 Dispatch <> init def
+R22359:22359 Dispatch <> r:157 var
+R22361:22361 Dispatch <> c:158 var
+R22366:22369 Coq.Init.Datatypes <> Some constr
+R22371:22371 Dispatch <> s:159 var
+R22394:22397 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22378:22382 Coq.Lists.List <> NoDup ind
+R22385:22390 Dispatch <> ip_ids def
+R22392:22392 Dispatch <> s:159 var
+R22414:22420 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22469:22469 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R22398:22402 Coq.Lists.List <> NoDup ind
+R22405:22410 Dispatch <> ip_wks def
+R22412:22412 Dispatch <> s:159 var
+binder 22428:22429 <> id:160
+R22447:22450 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22432:22433 Coq.Lists.List <> In def
+R22439:22443 Dispatch <> q_ids def
+R22445:22445 Dispatch <> s:159 var
+R22435:22436 Dispatch <> id:160 var
+R22451:22452 Coq.Init.Logic <> ::type_scope:'~'_x not
+R22453:22454 Coq.Lists.List <> In def
+R22460:22465 Dispatch <> ip_ids def
+R22467:22467 Dispatch <> s:159 var
+R22456:22457 Dispatch <> id:160 var
+R22512:22521 Dispatch <> safe_trace thm
+R22512:22521 Dispatch <> safe_trace thm
+prf 22734:22745 <> no_misassign
+binder 22756:22756 <> t:161
+binder 22758:22758 <> r:162
+binder 22760:22760 <> c:163
+binder 22762:22762 <> s:164
+R22774:22777 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22767:22771 Coq.Lists.List <> NoDup ind
+R22773:22773 Dispatch <> r:162 var
+R22803:22808 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22794:22796 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22778:22780 Dispatch <> run def
+R22782:22782 Dispatch <> t:161 var
+R22785:22788 Dispatch <> init def
+R22790:22790 Dispatch <> r:162 var
+R22792:22792 Dispatch <> c:163 var
+R22797:22800 Coq.Init.Datatypes <> Some constr
+R22802:22802 Dispatch <> s:164 var
+binder 22816:22816 <> j:165
+binder 22818:22818 <> w:166
+binder 22820:22821 <> cs:167
+R22848:22851 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22824:22825 Coq.Lists.List <> In def
+R22839:22844 Dispatch <> inprog proj
+R22846:22846 Dispatch <> s:164 var
+R22827:22827 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22829:22830 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22832:22833 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22836:22836 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R22828:22828 Dispatch <> j:165 var
+R22831:22831 Dispatch <> w:166 var
+R22834:22835 Dispatch <> cs:167 var
+R22871:22873 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R22852:22855 Dispatch <> qual def
+R22857:22858 Dispatch <> cs:167 var
+R22860:22860 Dispatch <> w:166 var
+R22863:22867 Dispatch <> j_cls proj
+R22869:22869 Dispatch <> j:165 var
+R22874:22877 Coq.Init.Datatypes <> true constr
+R22920:22929 Dispatch <> safe_trace thm
+R22920:22929 Dispatch <> safe_trace thm
+prf 23081:23098 <> dispatch_fresh_job
+binder 23109:23109 <> s:168
+binder 23111:23112 <> s':169
+R23122:23125 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23117:23119 Dispatch <> Inv rec
+R23121:23121 Dispatch <> s:168 var
+R23151:23156 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23141:23143 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23126:23129 Dispatch <> step def
+R23131:23131 Dispatch <> s:168 var
+R23133:23140 Dispatch <> Dispatch constr
+R23144:23147 Coq.Init.Datatypes <> Some constr
+R23149:23150 Dispatch <> s':169 var
+R23157:23163 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R23167:23168 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 23164:23164 <> j:170
+binder 23166:23166 <> w:171
+R23197:23214 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R23169:23170 Coq.Lists.List <> In def
+R23187:23192 Dispatch <> inprog proj
+R23194:23195 Dispatch <> s':169 var
+R23172:23172 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23174:23175 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23177:23178 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23184:23184 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R23173:23173 Dispatch <> j:170 var
+R23176:23176 Dispatch <> w:171 var
+R23179:23181 Dispatch <> cap proj
+R23183:23183 Dispatch <> s:168 var
+R23239:23256 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R23215:23216 Coq.Init.Logic <> ::type_scope:'~'_x not
+R23217:23218 Coq.Lists.List <> In def
+R23230:23235 Dispatch <> ip_ids def
+R23237:23237 Dispatch <> s:168 var
+R23221:23224 Dispatch <> j_id proj
+R23226:23226 Dispatch <> j:170 var
+R23257:23258 Coq.Lists.List <> In def
+R23270:23275 Dispatch <> ip_ids def
+R23277:23278 Dispatch <> s':169 var
+R23261:23264 Dispatch <> j_id proj
+R23266:23266 Dispatch <> j:170 var
+R23334:23346 Dispatch <> dispatch_spec thm
+R23334:23346 Dispatch <> dispatch_spec thm
+R23525:23528 Dispatch <> j_id proj
+R23525:23528 Dispatch <> j_id proj
+R23547:23556 Coq.Lists.List <> in_map_iff thm
+R23547:23556 Coq.Lists.List <> in_map_iff thm
+R23603:23608 Dispatch <> ip_ids def
+prf 23701:23723 <> shiftchange_keeps_state
+binder 23734:23734 <> s:172
+binder 23736:23736 <> c:173
+binder 23738:23739 <> s':174
+R23776:23781 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23766:23768 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23744:23747 Dispatch <> step def
+R23749:23749 Dispatch <> s:172 var
+R23752:23762 Dispatch <> ShiftChange constr
+R23764:23764 Dispatch <> c:173 var
+R23769:23772 Coq.Init.Datatypes <> Some constr
+R23774:23775 Dispatch <> s':174 var
+R23802:23805 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R23791:23793 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23782:23787 Dispatch <> inprog proj
+R23789:23790 Dispatch <> s':174 var
+R23794:23799 Dispatch <> inprog proj
+R23801:23801 Dispatch <> s:172 var
+R23824:23827 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R23814:23816 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23806:23810 Dispatch <> queue proj
+R23812:23813 Dispatch <> s':174 var
+R23817:23821 Dispatch <> queue proj
+R23823:23823 Dispatch <> s:172 var
+R23837:23839 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23828:23833 Dispatch <> roster proj
+R23835:23836 Dispatch <> s':174 var
+R23840:23845 Dispatch <> roster proj
+R23847:23847 Dispatch <> s:172 var
+prf 24026:24041 <> complete_enabled
+binder 24052:24052 <> s:175
+binder 24054:24054 <> w:176
+R24077:24080 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24070:24072 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24059:24065 Dispatch <> busy_wk def
+R24067:24067 Dispatch <> s:175 var
+R24069:24069 Dispatch <> w:176 var
+R24073:24076 Coq.Init.Datatypes <> true constr
+R24081:24087 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R24090:24091 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 24088:24089 <> s':177
+R24111:24113 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24092:24095 Dispatch <> step def
+R24097:24097 Dispatch <> s:175 var
+R24100:24107 Dispatch <> Complete constr
+R24109:24109 Dispatch <> w:176 var
+R24114:24117 Coq.Init.Datatypes <> Some constr
+R24119:24120 Dispatch <> s':177 var
+R24152:24155 Dispatch <> step def
+prf 24282:24309 <> complete_enabled_unqualified
+binder 24320:24320 <> s:178
+binder 24322:24322 <> j:179
+binder 24324:24324 <> w:180
+binder 24326:24327 <> cs:181
+R24356:24361 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24332:24333 Coq.Lists.List <> In def
+R24347:24352 Dispatch <> inprog proj
+R24354:24354 Dispatch <> s:178 var
+R24335:24335 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24337:24338 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24340:24341 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24344:24344 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24336:24336 Dispatch <> j:179 var
+R24339:24339 Dispatch <> w:180 var
+R24342:24343 Dispatch <> cs:181 var
+R24394:24399 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24386:24388 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24362:24365 Dispatch <> qual def
+R24368:24370 Dispatch <> cap proj
+R24372:24372 Dispatch <> s:178 var
+R24375:24375 Dispatch <> w:180 var
+R24378:24382 Dispatch <> j_cls proj
+R24384:24384 Dispatch <> j:179 var
+R24389:24393 Coq.Init.Datatypes <> false constr
+R24400:24406 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R24409:24410 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 24407:24408 <> s':182
+R24430:24432 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24411:24414 Dispatch <> step def
+R24416:24416 Dispatch <> s:178 var
+R24419:24426 Dispatch <> Complete constr
+R24428:24428 Dispatch <> w:180 var
+R24433:24436 Coq.Init.Datatypes <> Some constr
+R24438:24439 Dispatch <> s':182 var
+R24480:24495 Dispatch <> complete_enabled thm
+R24480:24495 Dispatch <> complete_enabled thm
+R24506:24516 Dispatch <> busy_wk_iff thm
+R24506:24516 Dispatch <> busy_wk_iff thm
+R24525:24534 Coq.Lists.List <> in_map_iff thm
+R24525:24534 Coq.Lists.List <> in_map_iff thm
+R24544:24544 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24546:24547 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24549:24550 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24553:24553 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24544:24544 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24546:24547 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24549:24550 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R24553:24553 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+prf 24576:24589 <> arrive_enabled
+binder 24600:24600 <> s:183
+binder 24602:24602 <> j:184
+R24632:24635 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24624:24626 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24607:24612 Dispatch <> queued def
+R24614:24614 Dispatch <> s:183 var
+R24617:24620 Dispatch <> j_id proj
+R24622:24622 Dispatch <> j:184 var
+R24627:24631 Coq.Init.Datatypes <> false constr
+R24663:24668 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24655:24657 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24636:24643 Dispatch <> assigned def
+R24645:24645 Dispatch <> s:183 var
+R24648:24651 Dispatch <> j_id proj
+R24653:24653 Dispatch <> j:184 var
+R24658:24662 Coq.Init.Datatypes <> false constr
+R24669:24675 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R24678:24679 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 24676:24677 <> s':185
+R24697:24699 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24680:24683 Dispatch <> step def
+R24685:24685 Dispatch <> s:183 var
+R24688:24693 Dispatch <> Arrive constr
+R24695:24695 Dispatch <> j:184 var
+R24700:24703 Coq.Init.Datatypes <> Some constr
+R24705:24706 Dispatch <> s':185 var
+R24743:24746 Dispatch <> step def
+prf 24801:24819 <> shiftchange_enabled
+binder 24830:24830 <> s:186
+binder 24832:24832 <> c:187
+R24837:24843 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R24846:24847 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 24844:24845 <> s':188
+R24870:24872 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24848:24851 Dispatch <> step def
+R24853:24853 Dispatch <> s:186 var
+R24856:24866 Dispatch <> ShiftChange constr
+R24868:24868 Dispatch <> c:187 var
+R24873:24876 Coq.Init.Datatypes <> Some constr
+R24878:24879 Dispatch <> s':188 var
+prf 25025:25040 <> dispatch_enabled
+binder 25051:25051 <> s:189
+R25056:25056 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25108:25114 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25057:25063 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25065:25066 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25064:25064 <> j:190
+R25081:25084 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25067:25068 Coq.Lists.List <> In def
+R25073:25077 Dispatch <> queue proj
+R25079:25079 Dispatch <> s:189 var
+R25070:25070 Dispatch <> j:190 var
+R25101:25103 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25085:25096 Dispatch <> dispatchable def
+R25098:25098 Dispatch <> s:189 var
+R25100:25100 Dispatch <> j:190 var
+R25104:25107 Coq.Init.Datatypes <> true constr
+R25115:25121 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25124:25125 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25122:25123 <> s':191
+R25141:25143 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25126:25129 Dispatch <> step def
+R25131:25131 Dispatch <> s:189 var
+R25133:25140 Dispatch <> Dispatch constr
+R25144:25147 Coq.Init.Datatypes <> Some constr
+R25149:25150 Dispatch <> s':191 var
+R25197:25212 Dispatch <> pick_job_some_ex thm
+R25217:25221 Dispatch <> queue proj
+R25197:25212 Dispatch <> pick_job_some_ex thm
+R25217:25221 Dispatch <> queue proj
+R25285:25297 Dispatch <> pick_job_spec thm
+R25285:25297 Dispatch <> pick_job_spec thm
+R25355:25370 Dispatch <> dispatchable_iff thm
+R25355:25370 Dispatch <> dispatchable_iff thm
+R25429:25443 Dispatch <> pick_wk_some_ex thm
+R25448:25452 Dispatch <> j_cls proj
+R25429:25443 Dispatch <> pick_wk_some_ex thm
+R25448:25452 Dispatch <> j_cls proj
+R25499:25502 Dispatch <> step def
+R25505:25515 Dispatch <> do_dispatch def
+prf 25721:25729 <> no_freeze
+binder 25740:25740 <> s:192
+R25745:25745 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25799:25805 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 25753:25753 <> c:193
+R25756:25762 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25765:25766 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25763:25764 <> s':194
+R25789:25791 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25767:25770 Dispatch <> step def
+R25772:25772 Dispatch <> s:192 var
+R25775:25785 Dispatch <> ShiftChange constr
+R25787:25787 Dispatch <> c:193 var
+R25792:25795 Coq.Init.Datatypes <> Some constr
+R25797:25798 Dispatch <> s':194 var
+R25806:25806 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25879:25885 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 25814:25814 <> w:195
+R25835:25838 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25828:25830 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25817:25823 Dispatch <> busy_wk def
+R25825:25825 Dispatch <> s:192 var
+R25827:25827 Dispatch <> w:195 var
+R25831:25834 Coq.Init.Datatypes <> true constr
+R25839:25845 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25848:25849 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25846:25847 <> s':196
+R25869:25871 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25850:25853 Dispatch <> step def
+R25855:25855 Dispatch <> s:192 var
+R25858:25865 Dispatch <> Complete constr
+R25867:25867 Dispatch <> w:195 var
+R25872:25875 Coq.Init.Datatypes <> Some constr
+R25877:25878 Dispatch <> s':196 var
+R25886:25886 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R26008:26015 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R26112:26112 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 25894:25894 <> j:197
+R25922:25925 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25914:25916 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25897:25902 Dispatch <> queued def
+R25904:25904 Dispatch <> s:192 var
+R25907:25910 Dispatch <> j_id proj
+R25912:25912 Dispatch <> j:197 var
+R25917:25921 Coq.Init.Datatypes <> false constr
+R25953:25969 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25945:25947 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25926:25933 Dispatch <> assigned def
+R25935:25935 Dispatch <> s:192 var
+R25938:25941 Dispatch <> j_id proj
+R25943:25943 Dispatch <> j:197 var
+R25948:25952 Coq.Init.Datatypes <> false constr
+R25970:25976 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25979:25980 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25977:25978 <> s':198
+R25998:26000 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25981:25984 Dispatch <> step def
+R25986:25986 Dispatch <> s:192 var
+R25989:25994 Dispatch <> Arrive constr
+R25996:25996 Dispatch <> j:197 var
+R26001:26004 Coq.Init.Datatypes <> Some constr
+R26006:26007 Dispatch <> s':198 var
+R26016:26016 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26068:26075 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26017:26023 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R26025:26026 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 26024:26024 <> j:199
+R26041:26044 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R26027:26028 Coq.Lists.List <> In def
+R26033:26037 Dispatch <> queue proj
+R26039:26039 Dispatch <> s:192 var
+R26030:26030 Dispatch <> j:199 var
+R26061:26063 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26045:26056 Dispatch <> dispatchable def
+R26058:26058 Dispatch <> s:192 var
+R26060:26060 Dispatch <> j:199 var
+R26064:26067 Coq.Init.Datatypes <> true constr
+R26076:26082 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R26085:26086 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 26083:26084 <> s':200
+R26102:26104 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26087:26090 Dispatch <> step def
+R26092:26092 Dispatch <> s:192 var
+R26094:26101 Dispatch <> Dispatch constr
+R26105:26108 Coq.Init.Datatypes <> Some constr
+R26110:26111 Dispatch <> s':200 var
+R26158:26176 Dispatch <> shiftchange_enabled thm
+R26158:26176 Dispatch <> shiftchange_enabled thm
+R26189:26204 Dispatch <> complete_enabled thm
+R26189:26204 Dispatch <> complete_enabled thm
+R26217:26230 Dispatch <> arrive_enabled thm
+R26217:26230 Dispatch <> arrive_enabled thm
+R26243:26258 Dispatch <> dispatch_enabled thm
+R26243:26258 Dispatch <> dispatch_enabled thm
+prf 26364:26382 <> step_obs_agree_some
+binder 26393:26393 <> s:201
+binder 26395:26395 <> e:202
+binder 26397:26398 <> s':203
+binder 26400:26400 <> o:204
+R26432:26435 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26417:26419 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26405:26412 Dispatch <> step_obs def
+R26414:26414 Dispatch <> s:201 var
+R26416:26416 Dispatch <> e:202 var
+R26420:26423 Coq.Init.Datatypes <> Some constr
+R26425:26425 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R26428:26429 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R26431:26431 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R26426:26427 Dispatch <> s':203 var
+R26430:26430 Dispatch <> o:204 var
+R26444:26446 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26436:26439 Dispatch <> step def
+R26441:26441 Dispatch <> s:201 var
+R26443:26443 Dispatch <> e:202 var
+R26447:26450 Coq.Init.Datatypes <> Some constr
+R26452:26453 Dispatch <> s':203 var
+R26503:26510 Dispatch <> step_obs def
+R26532:26535 Dispatch <> step def
+R26540:26545 Dispatch <> Arrive constr
+R26532:26535 Dispatch <> step def
+R26540:26545 Dispatch <> Arrive constr
+R26644:26647 Dispatch <> step def
+R26652:26662 Dispatch <> ShiftChange constr
+R26644:26647 Dispatch <> step def
+R26652:26662 Dispatch <> ShiftChange constr
+R26761:26764 Dispatch <> step def
+R26769:26776 Dispatch <> Complete constr
+R26761:26764 Dispatch <> step def
+R26769:26776 Dispatch <> Complete constr
+R26872:26875 Dispatch <> step def
+R26888:26898 Dispatch <> do_dispatch def
+R26888:26898 Dispatch <> do_dispatch def
+prf 26999:27017 <> step_obs_agree_none
+binder 27028:27028 <> s:205
+binder 27030:27030 <> e:206
+R27054:27057 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27047:27049 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27035:27042 Dispatch <> step_obs def
+R27044:27044 Dispatch <> s:205 var
+R27046:27046 Dispatch <> e:206 var
+R27050:27053 Coq.Init.Datatypes <> None constr
+R27066:27068 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27058:27061 Dispatch <> step def
+R27063:27063 Dispatch <> s:205 var
+R27065:27065 Dispatch <> e:206 var
+R27069:27072 Coq.Init.Datatypes <> None constr
+R27117:27124 Dispatch <> step_obs def
+R27146:27149 Dispatch <> step def
+R27154:27159 Dispatch <> Arrive constr
+R27146:27149 Dispatch <> step def
+R27154:27159 Dispatch <> Arrive constr
+R27229:27232 Dispatch <> step def
+R27237:27247 Dispatch <> ShiftChange constr
+R27229:27232 Dispatch <> step def
+R27237:27247 Dispatch <> ShiftChange constr
+R27317:27320 Dispatch <> step def
+R27325:27332 Dispatch <> Complete constr
+R27317:27320 Dispatch <> step def
+R27325:27332 Dispatch <> Complete constr
+R27399:27402 Dispatch <> step def
+R27415:27425 Dispatch <> do_dispatch def
+R27415:27425 Dispatch <> do_dispatch def
+sec 27770:27777 <> Examples
+def 27818:27819 <> w1
+R27823:27824 Dispatch <> Wk def
+def 27861:27862 <> w2
+R27866:27867 Dispatch <> Wk def
+def 27904:27907 <> clsA
+R27911:27913 Dispatch <> Cls def
+def 27945:27948 <> clsB
+R27952:27954 Dispatch <> Cls def
+def 28039:28044 <> oldCap
+R28048:28050 Dispatch <> Cap def
+R28055:28055 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28066:28067 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28078:28079 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28090:28090 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28056:28056 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28059:28060 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28065:28065 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28057:28058 Dispatch <> w1 def
+R28061:28064 Dispatch <> clsA def
+R28068:28068 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28071:28072 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28077:28077 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28069:28070 Dispatch <> w1 def
+R28073:28076 Dispatch <> clsB def
+R28080:28080 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28083:28084 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28089:28089 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28081:28082 Dispatch <> w2 def
+R28085:28088 Dispatch <> clsB def
+def 28162:28167 <> newCap
+R28171:28173 Dispatch <> Cap def
+R28178:28178 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28189:28190 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28201:28202 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28213:28213 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28179:28179 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28182:28183 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28188:28188 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28180:28181 Dispatch <> w1 def
+R28184:28187 Dispatch <> clsB def
+R28191:28191 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28194:28195 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28200:28200 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28192:28193 Dispatch <> w2 def
+R28196:28199 Dispatch <> clsA def
+R28203:28203 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28206:28207 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28212:28212 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R28204:28205 Dispatch <> w2 def
+R28208:28211 Dispatch <> clsB def
+def 28228:28230 <> jA1
+R28235:28239 Dispatch <> mkJob constr
+R28244:28247 Dispatch <> clsA def
+def 28292:28294 <> jA2
+R28299:28303 Dispatch <> mkJob constr
+R28308:28311 Dispatch <> clsA def
+def 28356:28358 <> jB1
+R28363:28367 Dispatch <> mkJob constr
+R28372:28375 Dispatch <> clsB def
+def 28421:28427 <> roster2
+R28432:28432 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28435:28436 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28439:28439 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28433:28434 Dispatch <> w1 def
+R28437:28438 Dispatch <> w2 def
+prf 28449:28461 <> roster2_nodup
+R28465:28469 Coq.Lists.List <> NoDup ind
+R28471:28477 Dispatch <> roster2 def
+R28496:28502 Dispatch <> roster2 def
+R28505:28506 Dispatch <> w1 def
+R28509:28510 Dispatch <> w2 def
+def 28699:28704 <> prefix
+R28711:28711 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28722:28723 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28732:28733 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28744:28745 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28756:28756 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28712:28717 Dispatch <> Arrive constr
+R28719:28721 Dispatch <> jA1 def
+R28724:28731 Dispatch <> Dispatch constr
+R28734:28739 Dispatch <> Arrive constr
+R28741:28743 Dispatch <> jA2 def
+R28746:28751 Dispatch <> Arrive constr
+R28753:28755 Dispatch <> jB1 def
+def 28805:28822 <> seq_complete_first
+R28835:28838 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R28829:28834 Dispatch <> prefix def
+R28839:28839 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28851:28852 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28871:28872 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28881:28882 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28891:28891 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28840:28847 Dispatch <> Complete constr
+R28849:28850 Dispatch <> w1 def
+R28853:28863 Dispatch <> ShiftChange constr
+R28865:28870 Dispatch <> newCap def
+R28873:28880 Dispatch <> Dispatch constr
+R28883:28890 Dispatch <> Dispatch constr
+def 28939:28953 <> seq_shift_first
+R28966:28969 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R28960:28965 Dispatch <> prefix def
+R28970:28970 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28989:28990 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29002:29003 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29012:29013 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29022:29022 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R28971:28981 Dispatch <> ShiftChange constr
+R28983:28988 Dispatch <> newCap def
+R28991:28998 Dispatch <> Complete constr
+R29000:29001 Dispatch <> w1 def
+R29004:29011 Dispatch <> Dispatch constr
+R29014:29021 Dispatch <> Dispatch constr
+def 29097:29117 <> replay_complete_first
+R29167:29171 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29123:29125 Dispatch <> run def
+R29127:29144 Dispatch <> seq_complete_first def
+R29147:29150 Dispatch <> init def
+R29152:29158 Dispatch <> roster2 def
+R29160:29165 Dispatch <> oldCap def
+R29172:29175 Coq.Init.Datatypes <> Some constr
+R29178:29184 Dispatch <> mkState constr
+R29186:29192 Dispatch <> roster2 def
+R29194:29199 Dispatch <> newCap def
+R29201:29201 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29219:29220 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29238:29238 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29202:29202 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29206:29207 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29210:29211 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29218:29218 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29203:29205 Dispatch <> jB1 def
+R29208:29209 Dispatch <> w1 def
+R29212:29217 Dispatch <> newCap def
+R29221:29221 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29225:29226 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29229:29230 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29237:29237 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29222:29224 Dispatch <> jA2 def
+R29227:29228 Dispatch <> w2 def
+R29231:29236 Dispatch <> newCap def
+R29240:29241 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 29391:29408 <> replay_shift_first
+R29455:29459 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29414:29416 Dispatch <> run def
+R29418:29432 Dispatch <> seq_shift_first def
+R29435:29438 Dispatch <> init def
+R29440:29446 Dispatch <> roster2 def
+R29448:29453 Dispatch <> oldCap def
+R29460:29463 Coq.Init.Datatypes <> Some constr
+R29466:29472 Dispatch <> mkState constr
+R29474:29480 Dispatch <> roster2 def
+R29482:29487 Dispatch <> newCap def
+R29489:29489 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29507:29508 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29526:29526 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29490:29490 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29494:29495 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29498:29499 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29506:29506 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29491:29493 Dispatch <> jB1 def
+R29496:29497 Dispatch <> w1 def
+R29500:29505 Dispatch <> newCap def
+R29509:29509 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29513:29514 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29517:29518 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29525:29525 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29510:29512 Dispatch <> jA2 def
+R29515:29516 Dispatch <> w2 def
+R29519:29524 Dispatch <> newCap def
+R29528:29529 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 29705:29729 <> shift_preserves_ownership
+R29793:29797 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R29735:29737 Dispatch <> run def
+R29746:29749 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R29740:29745 Dispatch <> prefix def
+R29750:29750 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R29769:29769 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R29751:29761 Dispatch <> ShiftChange constr
+R29763:29768 Dispatch <> newCap def
+R29773:29776 Dispatch <> init def
+R29778:29784 Dispatch <> roster2 def
+R29786:29791 Dispatch <> oldCap def
+R29798:29801 Coq.Init.Datatypes <> Some constr
+R29804:29810 Dispatch <> mkState constr
+R29812:29818 Dispatch <> roster2 def
+R29820:29825 Dispatch <> newCap def
+R29827:29827 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R29845:29845 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R29828:29828 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29832:29833 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29836:29837 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29844:29844 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R29829:29831 Dispatch <> jA1 def
+R29834:29835 Dispatch <> w1 def
+R29838:29843 Dispatch <> oldCap def
+R29847:29847 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29851:29852 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29856:29856 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R29848:29850 Dispatch <> jA2 def
+R29853:29855 Dispatch <> jB1 def
+def 29990:30017 <> old_wk_completes_after_shift
+R30094:30098 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30023:30025 Dispatch <> run def
+R30034:30037 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30028:30033 Dispatch <> prefix def
+R30038:30038 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30057:30058 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30070:30070 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30039:30049 Dispatch <> ShiftChange constr
+R30051:30056 Dispatch <> newCap def
+R30059:30066 Dispatch <> Complete constr
+R30068:30069 Dispatch <> w1 def
+R30074:30077 Dispatch <> init def
+R30079:30085 Dispatch <> roster2 def
+R30087:30092 Dispatch <> oldCap def
+R30099:30102 Coq.Init.Datatypes <> Some constr
+R30105:30111 Dispatch <> mkState constr
+R30113:30119 Dispatch <> roster2 def
+R30121:30126 Dispatch <> newCap def
+R30128:30129 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R30131:30131 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30135:30136 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30140:30140 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30132:30134 Dispatch <> jA2 def
+R30137:30139 Dispatch <> jB1 def
+def 30366:30383 <> old_table_picks_w1
+R30450:30454 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30389:30391 Dispatch <> run def
+R30400:30403 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R30394:30399 Dispatch <> prefix def
+R30404:30404 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30416:30417 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30426:30426 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30405:30412 Dispatch <> Complete constr
+R30414:30415 Dispatch <> w1 def
+R30418:30425 Dispatch <> Dispatch constr
+R30430:30433 Dispatch <> init def
+R30435:30441 Dispatch <> roster2 def
+R30443:30448 Dispatch <> oldCap def
+R30455:30458 Coq.Init.Datatypes <> Some constr
+R30461:30467 Dispatch <> mkState constr
+R30469:30475 Dispatch <> roster2 def
+R30477:30482 Dispatch <> oldCap def
+R30484:30484 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30502:30502 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30485:30485 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30489:30490 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30493:30494 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30501:30501 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30486:30488 Dispatch <> jA2 def
+R30491:30492 Dispatch <> w1 def
+R30495:30500 Dispatch <> oldCap def
+R30504:30504 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30508:30508 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30505:30507 Dispatch <> jB1 def
+def 30625:30642 <> priority_respected
+R30742:30746 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30648:30650 Dispatch <> run def
+R30652:30652 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30677:30678 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30703:30704 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30713:30713 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30653:30658 Dispatch <> Arrive constr
+R30661:30665 Dispatch <> mkJob constr
+R30670:30673 Dispatch <> clsB def
+R30679:30684 Dispatch <> Arrive constr
+R30687:30691 Dispatch <> mkJob constr
+R30696:30699 Dispatch <> clsB def
+R30705:30712 Dispatch <> Dispatch constr
+R30722:30725 Dispatch <> init def
+R30727:30733 Dispatch <> roster2 def
+R30735:30740 Dispatch <> oldCap def
+R30747:30750 Coq.Init.Datatypes <> Some constr
+R30753:30759 Dispatch <> mkState constr
+R30761:30767 Dispatch <> roster2 def
+R30769:30774 Dispatch <> oldCap def
+R30776:30776 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30806:30806 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30777:30777 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30793:30794 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30797:30798 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30805:30805 Coq.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R30778:30782 Dispatch <> mkJob constr
+R30787:30790 Dispatch <> clsB def
+R30795:30796 Dispatch <> w1 def
+R30799:30804 Dispatch <> oldCap def
+R30808:30808 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30824:30824 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R30809:30813 Dispatch <> mkJob constr
+R30818:30821 Dispatch <> clsB def
+def 30953:30975 <> reject_duplicate_arrive
+R31041:31043 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R30981:30983 Dispatch <> run def
+R30985:30985 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30996:30997 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R31006:31007 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R31018:31018 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R30986:30991 Dispatch <> Arrive constr
+R30993:30995 Dispatch <> jA1 def
+R30998:31005 Dispatch <> Dispatch constr
+R31008:31013 Dispatch <> Arrive constr
+R31015:31017 Dispatch <> jA1 def
+R31021:31024 Dispatch <> init def
+R31026:31032 Dispatch <> roster2 def
+R31034:31039 Dispatch <> oldCap def
+R31044:31047 Coq.Init.Datatypes <> None constr
+def 31139:31158 <> reject_idle_complete
+R31203:31205 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31164:31166 Dispatch <> run def
+R31168:31168 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R31180:31180 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R31169:31176 Dispatch <> Complete constr
+R31178:31179 Dispatch <> w1 def
+R31183:31186 Dispatch <> init def
+R31188:31194 Dispatch <> roster2 def
+R31196:31201 Dispatch <> oldCap def
+R31206:31209 Coq.Init.Datatypes <> None constr
+def 31313:31333 <> reject_empty_dispatch
+R31375:31377 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R31339:31341 Dispatch <> run def
+R31343:31343 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R31352:31352 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R31344:31351 Dispatch <> Dispatch constr
+R31355:31358 Dispatch <> init def
+R31360:31366 Dispatch <> roster2 def
+R31368:31373 Dispatch <> oldCap def
+R31378:31381 Coq.Init.Datatypes <> None constr
+R31426:31433 Dispatch Examples <> sec

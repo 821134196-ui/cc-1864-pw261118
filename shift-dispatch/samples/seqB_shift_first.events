@@ -1,0 +1,15 @@
+# 回放二：切班后完成（对应 Coq Example replay_shift_first）
+# 与回放一是同一次切班，只是完成事件的先后不同
+ROSTER 1 2
+CAP 1:1,1:2,2:2
+ARRIVE 10 1 5
+DISPATCH
+ARRIVE 11 1 5
+ARRIVE 12 2 5
+# 先切班：在办归属保持（jA1 仍挂在 w1，快照为旧表），队列不动
+SHIFT 1:2,2:1,2:2
+# 旧工位 w1 在切班【后】报完成：新表虽已无 w1 的甲类资格，仍受理
+COMPLETE 1
+# 释放的名额按新表使用：甲类派给 w2，乙类派给 w1
+DISPATCH
+DISPATCH
